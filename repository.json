@@ -1,0 +1,9 @@
+{
+  "Releases": [
+    {
+      "Id": "Multitrack",
+      "Version": "1.6.0",
+      "DownloadUrl": "https://raw.githubusercontent.com/llized207/adofai-multitrack/main/Multitrack.zip"
+    }
+  ]
+}
